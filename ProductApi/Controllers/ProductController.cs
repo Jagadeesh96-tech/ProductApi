@@ -9,7 +9,7 @@ namespace ProductApi.Controllers
         [HttpGet]
         public IActionResult Get()
         {
-            return Ok("Product API Version 1");
+            return Ok("Multile Product  are there in this API Version 2");
         }
     }
 }
